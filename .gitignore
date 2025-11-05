@@ -1,0 +1,8 @@
+# Ignorar el archivo de variables de entorno
+.env
+
+# Ignorar la base de datos de SQLite
+chronos_bot.db
+
+# Ignorar carpetas de caché de Python
+__pycache__/
